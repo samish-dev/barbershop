@@ -6,7 +6,7 @@ A booking app: customers pick a free time, and the barber sees his day at `/barb
 - **What the app must do:** `SPEC.md`
 - **Run it on your machine:** `npm install`, then `npm run dev`, then open [localhost:3000](http://localhost:3000). The barber's password there is `barber`.
 - **Check the rules:** `npm test`
-- **Two customers in the same second:** `npm run two-customers https://your-link.vercel.app`
+- **Two customers in the same second:** `npm run two-customers https://barbershop-production-56eabca1.up.railway.app`
 
 | Folder | What is inside |
 | --- | --- |
