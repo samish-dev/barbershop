@@ -15,5 +15,3 @@ A booking app: customers pick a free time, and the barber sees his day at `/barb
 | `repositories` | The data access: the only place that talks to the database |
 | `lib` | The shop's settings, and small helpers for times and answers |
 | `tests` | The barber's rules, checked by the computer |
-
-The full guide and the AI prompts are in the [Barbershop Kit](https://github.com/Software-Eng-Excellence/barbershop-kit).
